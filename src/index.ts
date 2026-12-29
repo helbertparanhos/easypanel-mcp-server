@@ -11,7 +11,7 @@ import { allTools, handleTool } from "./tools/index.js";
 import { mascararTexto } from "./mascarar.js";
 
 const server = new Server(
-  { name: "easypanel-mcp", version: "3.0.1" },
+  { name: "easypanel-mcp", version: "3.0.3" },
   { capabilities: { tools: {} } }
 );
 

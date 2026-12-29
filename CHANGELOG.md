@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.0.3] - 2026-12-29
+
+### Security
+- `zod` 4.6.7 (fecha o GHSA-mrhx-c7xc-m3w5), `ws` 8.23.0 e demais dependências de runtime nas versões corrigidas. `npm audit` sem nenhum aviso. As 57 tools seguem com o mesmo esquema.
+
+### Changed
+- Autor, links e selos apontam para Helbert Paranhos (helbertparanhos.com.br, YouTube @helbertparanhos).
+
 ## [3.0.2] - 2026-11-05
 
 ### Security

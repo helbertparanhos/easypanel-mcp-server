@@ -18,10 +18,10 @@
 [![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-Compatible-D97706?style=flat-square)](https://claude.ai/download)
 
 [![Instagram](https://img.shields.io/badge/@helbertparanhos-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/helbertparanhos)
-[![YouTube](https://img.shields.io/badge/stratacademy-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@stratacademy)
+[![YouTube](https://img.shields.io/badge/@helbertparanhos-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@helbertparanhos)
 [![LinkedIn](https://img.shields.io/badge/helbert--paranhos-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/helbert-paranhos/)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/helbertparanhos)
-[![Strat Academy](https://img.shields.io/badge/Strat%20Academy-8B5CF6?style=flat-square)](https://stratacademy.com.br)
+[![Website](https://img.shields.io/badge/helbertparanhos.com.br-111827?style=flat-square)](https://helbertparanhos.com.br)
 
 ---
 
@@ -374,19 +374,19 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add
 
 ## 👤 Author
 
-Created by **[Helbert Paranhos](https://github.com/helbertparanhos)** from **[Strat Academy](https://stratacademy.com.br)**.
+Created by **[Helbert Paranhos](https://github.com/helbertparanhos)** — [helbertparanhos.com.br](https://helbertparanhos.com.br).
 
 [![Instagram](https://img.shields.io/badge/@helbertparanhos-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/helbertparanhos)
-[![YouTube](https://img.shields.io/badge/stratacademy-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@stratacademy)
+[![YouTube](https://img.shields.io/badge/@helbertparanhos-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@helbertparanhos)
 [![LinkedIn](https://img.shields.io/badge/helbert--paranhos-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/helbert-paranhos/)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/helbertparanhos)
 
-If this project was useful, consider giving it a ⭐ and following [Strat Academy](https://stratacademy.com.br) for more AI automation content.
+If this project was useful, consider giving it a ⭐ and following [Helbert Paranhos](https://www.youtube.com/@helbertparanhos) for more AI automation content.
 
 ---
 
 ## 📄 License
 
-MIT © [Helbert Paranhos](https://github.com/helbertparanhos) / [Strat Academy](https://stratacademy.com.br)
+MIT © [Helbert Paranhos](https://github.com/helbertparanhos)
 
 See [LICENSE](LICENSE) for details.
